@@ -1,22 +1,39 @@
-<nav class="sticky top-0 z-50 bg-white border-b border-gray-200 shadow-sm">
-    <div class="max-w-7xl mx-auto flex items-center justify-between gap-4 px-4 sm:px-6 lg:px-10 py-3">
-        <a href="/listings" class="logo shrink-0">
-            <img src="/images/logo.webp" class="h-10 w-28 object-contain" alt="Airbnb logo">
+<nav class="sticky top-0 z-50 bg-white border-b border-gray-200">
+    <div class="max-w-7xl mx-auto flex flex-wrap md:flex-nowrap items-center justify-between gap-x-4 gap-y-3 px-4 sm:px-6 lg:px-10 py-3">
+
+        <a href="/listings" class="logo shrink-0" aria-label="Nestora home">
+            <%- include("logo.ejs") %>
         </a>
 
-        <ul class="flex items-center gap-4 sm:gap-6 text-sm font-medium text-gray-700">
-            <li class="hidden sm:block"><a href="/listings" class="hover:text-black transition-colors">Home</a></li>
-            <li><a href="/listings" class="hover:text-black transition-colors">All listings</a></li>
-            <li><a href="/listings/new" class="hover:text-black transition-colors">New Listing</a></li>
-        </ul>
+        <!-- Search bar (stacks below on mobile, centred on desktop) -->
+        <form method="GET" action="/listings" role="search"
+            class="order-last md:order-none w-full md:w-auto md:flex-1 md:max-w-md">
+            <div class="flex items-center h-11 pl-5 pr-1.5 rounded-full border border-gray-300 bg-white shadow-sm hover:shadow-md focus-within:shadow-md focus-within:border-gray-400 transition-shadow">
+                <input type="search" name="search" value="<%= (typeof search !== 'undefined' && search) || '' %>"
+                    placeholder="Search destinations, e.g. Goa, Manali"
+                    aria-label="Search destinations"
+                    class="flex-1 min-w-0 bg-transparent text-sm outline-none placeholder:text-gray-500">
+                <button type="submit" aria-label="Search"
+                    class="h-8 w-8 shrink-0 flex items-center justify-center rounded-full bg-[#FF385C] hover:bg-[#E31C5F] text-white cursor-pointer transition-colors">
+                    <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+                        stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <circle cx="11" cy="11" r="7" />
+                        <path d="m20 20-3.5-3.5" />
+                    </svg>
+                </button>
+            </div>
+        </form>
 
-        <ul class="flex items-center gap-3 text-sm font-medium">
+        <ul class="flex items-center gap-2 sm:gap-3 text-sm font-medium">
+            <li class="hidden lg:block">
+                <a href="/listings" class="px-3 py-2 rounded-full hover:bg-gray-100 transition-colors">All listings</a>
+            </li>
+            <li class="hidden sm:block">
+                <a href="/listings/new" class="px-3 py-2 rounded-full hover:bg-gray-100 transition-colors">New Listing</a>
+            </li>
             <% if (!currUser) { %>
                 <li class="hidden sm:block">
-                    <a href="/signup" class="px-3 py-2 rounded-full hover:bg-gray-100 transition-colors">Sign Up</a>
-                </li>
-                <li class="hidden sm:flex bg-gray-100 p-2 rounded-full">
-                    <img class="h-5 w-5" src="/images/globe.svg" alt="Language">
+                    <a href="/signup" class="px-3 py-2 rounded-full hover:bg-gray-100 transition-colors">Become a host</a>
                 </li>
                 <li>
                     <a href="/login" class="px-4 py-2 rounded-full border border-gray-300 hover:shadow-md transition-shadow">Login</a>
@@ -26,7 +43,6 @@
                     <span class="h-8 w-8 rounded-full bg-gray-900 text-white flex items-center justify-center uppercase">
                         <%= currUser.username ? currUser.username.charAt(0) : "U" %>
                     </span>
-                    <span class="max-w-28 truncate"><%= currUser.username %></span>
                 </li>
                 <li>
                     <a href="/logout" class="px-4 py-2 rounded-full border border-gray-300 hover:shadow-md transition-shadow">Sign out</a>

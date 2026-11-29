@@ -1,54 +1,103 @@
-<footer class="bg-gray-100 border-t border-gray-200 mt-12">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-10 py-10">
-        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 pb-10 border-b border-gray-300 text-sm">
+<footer class="bg-[#faf8f5] border-t border-gray-200 mt-16">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-10 pt-14 pb-8">
+
+        <div class="grid grid-cols-2 lg:grid-cols-5 gap-10 pb-12 border-b border-gray-200 text-sm">
+
+            <!-- Brand -->
+            <div class="col-span-2 flex flex-col gap-5">
+                <a href="/listings" class="w-fit"><%- include("logo.ejs") %></a>
+                <p class="text-gray-600 leading-relaxed max-w-xs">
+                    Handpicked homes, villas and hideaways for unforgettable stays. Find your next nest, anywhere.
+                </p>
+                <div class="flex items-center gap-3">
+                    <a href="#" aria-label="Instagram"
+                        class="h-10 w-10 flex items-center justify-center rounded-full border border-gray-300 text-gray-700 hover:bg-gray-900 hover:border-gray-900 hover:text-white transition-colors">
+                        <svg class="h-[18px] w-[18px]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <rect width="20" height="20" x="2" y="2" rx="5" ry="5" />
+                            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                            <line x1="17.5" x2="17.51" y1="6.5" y2="6.5" />
+                        </svg>
+                    </a>
+                    <a href="#" aria-label="Facebook"
+                        class="h-10 w-10 flex items-center justify-center rounded-full border border-gray-300 text-gray-700 hover:bg-gray-900 hover:border-gray-900 hover:text-white transition-colors">
+                        <svg class="h-[18px] w-[18px]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" />
+                        </svg>
+                    </a>
+                    <a href="#" aria-label="X"
+                        class="h-10 w-10 flex items-center justify-center rounded-full border border-gray-300 text-gray-700 hover:bg-gray-900 hover:border-gray-900 hover:text-white transition-colors">
+                        <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <path d="M4 4l16 16M20 4 4 20" />
+                        </svg>
+                    </a>
+                    <a href="#" aria-label="YouTube"
+                        class="h-10 w-10 flex items-center justify-center rounded-full border border-gray-300 text-gray-700 hover:bg-gray-900 hover:border-gray-900 hover:text-white transition-colors">
+                        <svg class="h-[18px] w-[18px]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <path d="M2.5 17a24.1 24.1 0 0 1 0-10 2 2 0 0 1 1.4-1.4 49.6 49.6 0 0 1 16.2 0A2 2 0 0 1 21.5 7a24.1 24.1 0 0 1 0 10 2 2 0 0 1-1.4 1.4 49.6 49.6 0 0 1-16.2 0A2 2 0 0 1 2.5 17" />
+                            <path d="m10 15 5-3-5-3z" />
+                        </svg>
+                    </a>
+                </div>
+            </div>
+
             <div class="support flex flex-col gap-3">
-                <div class="font-semibold text-base">Support</div>
-                <p><a href="#" class="text-gray-600 hover:underline">Help Center</a></p>
-                <p><a href="#" class="text-gray-600 hover:underline">Get help with a safety issue</a></p>
-                <p><a href="#" class="text-gray-600 hover:underline">AirCover</a></p>
-                <p><a href="#" class="text-gray-600 hover:underline">Anti-discrimination</a></p>
-                <p><a href="#" class="text-gray-600 hover:underline">Disability Support</a></p>
-                <p><a href="#" class="text-gray-600 hover:underline">Cancellation options</a></p>
-                <p><a href="#" class="text-gray-600 hover:underline">Report neighbourhood concern</a></p>
+                <div class="font-display text-base font-semibold text-gray-900">Support</div>
+                <p><a href="#" class="text-gray-600 hover:text-black hover:underline">Help Center</a></p>
+                <p><a href="#" class="text-gray-600 hover:text-black hover:underline">Safety information</a></p>
+                <p><a href="#" class="text-gray-600 hover:text-black hover:underline">NestCover</a></p>
+                <p><a href="#" class="text-gray-600 hover:text-black hover:underline">Anti-discrimination</a></p>
+                <p><a href="#" class="text-gray-600 hover:text-black hover:underline">Disability support</a></p>
+                <p><a href="#" class="text-gray-600 hover:text-black hover:underline">Cancellation options</a></p>
+                <p><a href="#" class="text-gray-600 hover:text-black hover:underline">Report a concern</a></p>
             </div>
+
             <div class="hosting flex flex-col gap-3">
-                <div class="font-semibold text-base">Hosting</div>
-                <p><a href="#" class="text-gray-600 hover:underline">Airbnb your house</a></p>
-                <p><a href="#" class="text-gray-600 hover:underline">Airbnb your experience</a></p>
-                <p><a href="#" class="text-gray-600 hover:underline">Airbnb your service</a></p>
-                <p><a href="#" class="text-gray-600 hover:underline">AirCover for Hosts</a></p>
-                <p><a href="#" class="text-gray-600 hover:underline">Hosting Resources</a></p>
-                <p><a href="#" class="text-gray-600 hover:underline">Community forum</a></p>
-                <p><a href="#" class="text-gray-600 hover:underline">Hosting Responsibility</a></p>
-                <p><a href="#" class="text-gray-600 hover:underline">Join a free hosting class</a></p>
-                <p><a href="#" class="text-gray-600 hover:underline">Find a co-host</a></p>
-                <p><a href="#" class="text-gray-600 hover:underline">Refer a host</a></p>
+                <div class="font-display text-base font-semibold text-gray-900">Hosting</div>
+                <p><a href="#" class="text-gray-600 hover:text-black hover:underline">Host your home</a></p>
+                <p><a href="#" class="text-gray-600 hover:text-black hover:underline">Host an experience</a></p>
+                <p><a href="#" class="text-gray-600 hover:text-black hover:underline">NestCover for Hosts</a></p>
+                <p><a href="#" class="text-gray-600 hover:text-black hover:underline">Hosting resources</a></p>
+                <p><a href="#" class="text-gray-600 hover:text-black hover:underline">Community forum</a></p>
+                <p><a href="#" class="text-gray-600 hover:text-black hover:underline">Responsible hosting</a></p>
+                <p><a href="#" class="text-gray-600 hover:text-black hover:underline">Free hosting class</a></p>
+                <p><a href="#" class="text-gray-600 hover:text-black hover:underline">Find a co-host</a></p>
             </div>
-            <div class="airbnb flex flex-col gap-3">
-                <div class="font-semibold text-base">Airbnb</div>
-                <p><a href="#" class="text-gray-600 hover:underline">2025 Summer Release</a></p>
-                <p><a href="#" class="text-gray-600 hover:underline">Newsrooms</a></p>
-                <p><a href="#" class="text-gray-600 hover:underline">Careers</a></p>
-                <p><a href="#" class="text-gray-600 hover:underline">Investors</a></p>
-                <p><a href="#" class="text-gray-600 hover:underline">Airbnb.org emergency stays</a></p>
+
+            <div class="nestora flex flex-col gap-3">
+                <div class="font-display text-base font-semibold text-gray-900">Nestora</div>
+                <p><a href="#" class="text-gray-600 hover:text-black hover:underline">Winter Release 2026</a></p>
+                <p><a href="#" class="text-gray-600 hover:text-black hover:underline">Newsroom</a></p>
+                <p><a href="#" class="text-gray-600 hover:text-black hover:underline">Careers</a></p>
+                <p><a href="#" class="text-gray-600 hover:text-black hover:underline">Investors</a></p>
+                <p><a href="#" class="text-gray-600 hover:text-black hover:underline">Emergency stays</a></p>
             </div>
         </div>
 
-        <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-4 pt-6 text-sm text-gray-600">
-            <p>
-                &copy; 2026 Airbnb, Inc. &middot;
-                <a href="#" class="hover:underline">Privacy</a> &middot;
-                <a href="#" class="hover:underline">Terms</a> &middot;
-                <a href="#" class="hover:underline">Company details</a>
+        <div class="flex flex-col-reverse lg:flex-row lg:items-center lg:justify-between gap-5 pt-6 text-sm text-gray-600">
+            <p class="flex flex-wrap items-center gap-x-2 gap-y-1">
+                <span>&copy; <%= new Date().getFullYear() %> Nestora, Inc.</span>
+                <span aria-hidden="true">&middot;</span>
+                <a href="#" class="hover:text-black hover:underline">Privacy</a>
+                <span aria-hidden="true">&middot;</span>
+                <a href="#" class="hover:text-black hover:underline">Terms</a>
+                <span aria-hidden="true">&middot;</span>
+                <a href="#" class="hover:text-black hover:underline">Sitemap</a>
+                <span aria-hidden="true">&middot;</span>
+                <a href="#" class="hover:text-black hover:underline">Company details</a>
             </p>
-            <div class="flex items-center gap-5">
-                <p class="flex items-center gap-2 font-medium text-gray-800">
-                    <img class="h-4" src="/images/globe.svg" alt=""> English (IN)
-                </p>
-                <p class="font-medium text-gray-800">&#8377; INR</p>
-                <a href="#" aria-label="Facebook"><img class="h-4" src="/images/facebook.svg" alt="Facebook"></a>
-                <a href="#" aria-label="X"><img class="h-4" src="/images/x.svg" alt="X"></a>
-                <a href="#" aria-label="Instagram"><img class="h-4" src="/images/insta.svg" alt="Instagram"></a>
+            <div class="flex flex-wrap items-center gap-3">
+                <button type="button" class="flex items-center gap-2 px-4 py-2 rounded-full border border-gray-300 font-medium text-gray-800 hover:bg-white cursor-pointer transition-colors">
+                    <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <circle cx="12" cy="12" r="10" /><path d="M2 12h20" />
+                        <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" />
+                    </svg>
+                    English (IN)
+                </button>
+                <button type="button" class="px-4 py-2 rounded-full border border-gray-300 font-medium text-gray-800 hover:bg-white cursor-pointer transition-colors">&#8377; INR</button>
+                <a href="#top" class="flex items-center gap-1.5 px-4 py-2 rounded-full bg-gray-900 text-white font-medium hover:bg-black transition-colors">
+                    Back to top
+                    <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 15 7-7 7 7" /></svg>
+                </a>
             </div>
         </div>
     </div>
